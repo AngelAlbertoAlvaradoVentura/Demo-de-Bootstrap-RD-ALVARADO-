@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RD ALVARADO - Soporte Técnico Premium</title>
+
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* Paleta de Colores más profesional (Azul Oscuro/Navy) */
+        .support-primary { background-color: #004d99; color: white; } 
+        .support-secondary { background-color: #007bff; color: white; } /* Azul Bootstrap */
+
+        /* Estilo del Hero (sección principal) */
+        .support-hero {
+            background: linear-gradient(135deg, #f0f8ff, #e0f7ff); /* Degradado suave */
+            color: #004d99; 
+            padding: 6rem 1.5rem; /* Más espacio */
+            text-align: center;
+            margin-bottom: 0;
+        }
+        
+        /* Estilo para las cabeceras de las tarjetas */
+        .support-card-header {
+            background-color: #004d99; 
+            color: white;
+            padding: 1rem;
+            font-weight: bold;
+        }
+
+        /* Espaciado general de secciones */
+        .section-spacing {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        
+        /* Efecto de elevación en cards al pasar el ratón (atractivo) */
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 0.75rem; /* Bordes más redondeados */
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+        }
+
+        /* Estilo de imágenes en carrusel y secciones */
+        .carousel-item img, .carousel-item video, .img-fluid {
+            border-radius: 0.5rem;
+        }
+
+        /* AJUSTE PARA HACER EL CARRUSEL "MEDIANO" (450px de altura) */
+        #carouselExampleIndicators .carousel-inner {
+            max-height: 450px; 
+            overflow: hidden;
+        }
+        
+        #carouselExampleIndicators .carousel-inner img,
+        #carouselExampleIndicators .carousel-inner video {
+            height: 450px; 
+            object-fit: cover; 
+        }
+
+        .map-container {
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        
+        /* Logo más estilizado */
+        .logo-img {
+            /* Fuente de imagen actualizada a RDalvarado.jpg */
+            max-height: 45px; /* Aumentado ligeramente para el nuevo logo */
+            margin-right: 8px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark support-primary sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="RDalvarado.jpg" alt="Logo RD Alvarado Soporte Técnico" class="logo-img"> 
+                RD ALVARADO
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#historia"><i class="bi bi-info-circle me-1"></i> Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios"><i class="bi bi-gear-fill me-1"></i> Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#carrusel-trabajo"><i class="bi bi-code-slash me-1"></i> Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto"><i class="bi bi-geo-alt-fill me-1"></i> Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-light btn-sm ms-3 text-dark fw-bold rounded-pill" data-bs-toggle="modal" data-bs-target="#demoModal"><i class="bi bi-ticket-fill me-1"></i> Abrir Ticket</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="support-hero">
+        <div class="container">
+            <h1 class="display-3 fw-bolder mb-3">Soporte Certificado. Soluciones Confiables.</h1>
+            <p class="lead mb-4">Especialistas en mantenimiento y reparación con **certificación Lexmark**. Recuperación de datos crítica.</p>
+            <button type="button" class="btn btn-primary btn-lg mt-3 shadow-lg rounded-pill" data-bs-toggle="modal" data-bs-target="#demoModal">
+                <i class="bi bi-life-preserver me-2"></i> Abrir Ticket de Soporte Ahora
+            </button>
+        </div>
+    </header>
+
+    <div class="container mt-4">
+        <div class="alert alert-info alert-dismissible fade show shadow-sm" role="alert">
+            <i class="bi bi-patch-check-fill me-2"></i> <strong>¡Especialistas Lexmark!</strong> Contáctanos para soporte certificado: **557 859 9983**.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+    
+    <section id="historia" class="container section-spacing">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 order-md-1">
+                <h2 class="display-6 fw-bold text-dark border-bottom pb-2 mb-4">Quiénes Somos</h2>
+                <p class="lead text-muted">Llevamos la **confiabilidad** a tu infraestructura TI.</p>
+                <p>Fundamos RD ALVARADO con la visión de ofrecer **soluciones TI profesionales** que no solo resuelvan problemas, sino que garanticen la continuidad y eficiencia operativa. Nos diferenciamos por nuestro **enfoque proactivo** y la alta especialización en marcas clave como **Lexmark**.</p>
+                <p>Nuestro equipo está comprometido con la **calidad** y la **satisfacción del cliente**, asegurando que tus equipos estén siempre en óptimas condiciones de rendimiento y seguridad.</p>
+            </div>
+            <div class="col-md-6 order-md-2">
+                <img src="soporte.jpg" class="img-fluid rounded shadow-lg" alt="Estación de trabajo de soporte técnico">
+            </div>
+        </div>
+    </section>
+
+    <hr class="my-0">
+
+    <section id="servicios" class="bg-light section-spacing">
+        <div class="container">
+            <h2 class="display-6 fw-bold text-center mb-5 text-dark">Nuestra Oferta de Servicios</h2>
+            <div class="row text-center g-4">
+                
+                <div class="col-md-4">
+                    <div class="card h-100 shadow p-0">
+                        <div class="support-card-header text-center">
+                            <i class="bi bi-laptop-fill me-2"></i> Mantenimiento Integral 
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush text-start">
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Mantenimiento (Preventivo y Correctivo)</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Formateo e instalación de S.O.</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Instalación de programas y software.</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#contacto" class="btn btn-outline-primary w-100">Cotizar Servicio</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 shadow p-0">
+                        <div class="support-card-header text-center">
+                            <i class="bi bi-cpu-fill me-2"></i> Optimización y Hardware 
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush text-start">
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Optimización y limpieza profunda.</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Reparación y recuperación de archivos.</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Actualización de HDD a SSD para velocidad.</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#contacto" class="btn btn-outline-primary w-100">Pedir Diagnóstico</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card h-100 shadow p-0">
+                        <div class="support-card-header text-center">
+                            <i class="bi bi-printer-fill me-2"></i> Especialistas en Impresoras 
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush text-start">
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Instalación, configuración y diagnósticos.</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Actualizaciones de firmware.</li>
+                                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Soporte para dispositivos de almacenamiento.</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#contacto" class="btn btn-outline-primary w-100">Soporte Lexmark</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="carrusel-trabajo" class="section-spacing">
+        <div class="container">
+            <h2 class="display-6 fw-bold text-center mb-5 border-bottom pb-2">Galería de Proyectos</h2>
+            
+            <div id="carouselExampleIndicators" class="carousel slide shadow-lg" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner">
+                    
+                    <div class="carousel-item active">
+                        <img src="soporte 1.jpg" class="d-block w-100" alt="Mantenimiento de placa madre y CPU" loading="lazy">
+                        <div class="carousel-caption d-none d-md-block support-card-header rounded-pill opacity-75">
+                            <h5><i class="bi bi-search me-2"></i> Diagnóstico de Componentes Críticos</h5>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <img src="soporte 2.jpg" class="d-block w-100" alt="Limpieza de ventilador sucio" loading="lazy">
+                        <div class="carousel-caption d-none d-md-block support-card-header rounded-pill opacity-75">
+                            <h5><i class="bi bi-droplet-fill me-2"></i> Mantenimiento Preventivo Detallado</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="soporte 3.jpg" class="d-block w-100" alt="Instalación de SSD Kingston en laptop" loading="lazy">
+                        <div class="carousel-caption d-none d-md-block support-card-header rounded-pill opacity-75">
+                            <h5><i class="bi bi-lightning-charge-fill me-2"></i> Mejora de Rendimiento (SSD)</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="impresora soporte 2.jpg" class="d-block w-100" alt="Componentes internos de una impresora" loading="lazy">
+                        <div class="carousel-caption d-none d-md-block support-card-header rounded-pill opacity-75">
+                            <h5><i class="bi bi-puzzle-fill me-2"></i> Reparación de Electrónica de Impresoras</h5>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev" aria-label="Diapositiva Anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next" aria-label="Diapositiva Siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="my-0">
+
+    <section id="contacto" class="container section-spacing bg-light">
+        <div class="row align-items-start">
+            <div class="col-md-6 order-md-2 mb-4">
+                <h2 class="display-6 fw-bold text-dark border-bottom pb-2 mb-4">¡Contáctanos y Ubícanos!</h2>
+                <p class="lead text-muted">Agenda tu servicio a domicilio o visita nuestro centro de soporte en Ciudad del Carmen.</p>
+                
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-pin-map-fill h3 text-primary me-3"></i>
+                    <div>
+                        <h3 class="h5 fw-bold text-primary mb-0">Dirección de Servicio</h3>
+                        <p class="mb-0">**Av. Camarón #749, Colonia Morelos**</p> 
+                        <p class="mb-0">**Ciudad del Carmen, Campeche**</p>
+                    </div>
+                </div>
+                
+                <div class="d-flex align-items-center mb-3">
+                    <i class="bi bi-telephone-fill h3 text-primary me-3"></i>
+                    <div>
+                        <h3 class="h5 fw-bold text-primary mb-0">Llama Directo</h3>
+                        <p class="mb-0">📞 **557 859 9983**</p>
+                    </div>
+                </div>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <i class="bi bi-envelope-fill h3 text-primary me-3"></i>
+                    <div>
+                        <h3 class="h5 fw-bold text-primary mb-0">Correo Electrónico</h3>
+                        <p class="mb-0">📧 **alvarado.soporte2025@gmail.com**</p>
+                    </div>
+                </div>
+                
+                <button type="button" class="btn btn-success btn-lg shadow rounded-pill" data-bs-toggle="modal" data-bs-target="#demoModal">
+                    <i class="bi bi-send-fill me-2"></i> Abrir Ticket Rápido
+                </button>
+            </div>
+            
+            <div class="col-md-6 order-md-1 mt-4 mt-md-0">
+                <h3 class="h4 fw-bold text-dark mb-3">Localiza Nuestro Centro</h3>
+                <div class="map-container shadow-lg">
+                    <iframe 
+                        src="https://www.google.com/maps/@18.6620575,-91.8189257,3a,75y,187.91h,90t/data=!3m7!1e1!3m5!1smkd5wYAQWauUI9SLqtP6gQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dmkd5wYAQWauUI9SLqtP6gQ%26yaw%3D187.9133268571101!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI1MTAyMi4wIKXMDSoASAFQAw%3D%3D" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de RD ALVARADO Soporte Técnico en Av. Camarón 749"
+                    ></iframe>
+                </div>
+                <p class="text-center mt-3 text-muted">Ofrecemos servicio a domicilio en toda la zona de Ciudad del Carmen.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="demoModal" tabindex="-1" aria-labelledby="demoModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow-lg">
+                <div class="modal-header support-card-header">
+                    <h5 class="modal-title" id="demoModalLabel"><i class="bi bi-chat-left-text-fill me-2"></i> Abrir Nuevo Ticket de Soporte</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <form action="https://formspree.io/f/SU_ID_DE_FORMULARIO" method="POST">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="ticket-name" class="form-label">Tu Nombre</label>
+                            <input type="text" class="form-control" id="ticket-name" name="Nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="ticket-email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="ticket-email" name="Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="ticket-subject" class="form-label">Asunto del Problema</label>
+                            <input type="text" class="form-control" id="ticket-subject" name="Asunto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="ticket-details" class="form-label">Describe el Problema</label>
+                            <textarea class="form-control" id="ticket-details" name="Mensaje" rows="3" required></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-primary"><i class="bi bi-send-fill me-2"></i> Enviar Ticket</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="support-primary text-center py-4">
+        <p class="mb-0"><i class="bi bi-c-circle me-1"></i> 2025 RD ALVARADO Soporte Técnico. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
